@@ -1,0 +1,14 @@
+tools:
+  - name: retrieve_similar
+    description: 从冻结开发集找一条语义不同和一条语义一致的相似句对，辅助判断当前句对。
+    parameters:
+      type: object
+      properties:
+        mode:
+          type: string
+          enum: [topic, structure]
+          description: topic 优先匹配话题字词，structure 优先匹配句对的字词重合程度。
+      required: [mode]
+    source: data/dev1200.jsonl
+    max_results: 2
+    max_calls_per_item: 1

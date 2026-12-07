@@ -1,0 +1,62 @@
+{
+  "fixture": "local stub; 250 ms row budget, 150 ms request timeout",
+  "result": {
+    "item_id": "forced_timeout",
+    "output": null,
+    "status": "timeout",
+    "latency_ms": 265,
+    "usage": {
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost": 0.0,
+      "tool_calls": 0
+    }
+  },
+  "trace": {
+    "item_id": "forced_timeout",
+    "events": [
+      {
+        "event": "model",
+        "step": "plan",
+        "attempt": 1,
+        "messages": [
+          {
+            "role": "system",
+            "content": "为中文句对选择案例检索方式。句中人名、地点或术语集中时选 topic，两句词语高度重合且疑似语序或关系变化时选 structure。只输出 JSON，例如 {\"tool\":\"retrieve_similar\",\"mode\":\"topic\"}。"
+          },
+          {
+            "role": "user",
+            "content": "{\"text_pair\":[\"杭州在浙江。\",\"浙江在杭州。\"]}"
+          }
+        ],
+        "latency_ms": 172,
+        "status": "timeout",
+        "reason": "request_timeout"
+      },
+      {
+        "event": "model",
+        "step": "plan",
+        "attempt": 2,
+        "messages": [
+          {
+            "role": "system",
+            "content": "为中文句对选择案例检索方式。句中人名、地点或术语集中时选 topic，两句词语高度重合且疑似语序或关系变化时选 structure。只输出 JSON，例如 {\"tool\":\"retrieve_similar\",\"mode\":\"topic\"}。"
+          },
+          {
+            "role": "user",
+            "content": "{\"text_pair\":[\"杭州在浙江。\",\"浙江在杭州。\"]}"
+          }
+        ],
+        "latency_ms": 93,
+        "status": "timeout",
+        "reason": "request_timeout"
+      },
+      {
+        "event": "stop",
+        "status": "timeout",
+        "reason": "plan_request_timeout",
+        "output": null
+      }
+    ]
+  }
+}

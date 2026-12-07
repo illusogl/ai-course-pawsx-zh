@@ -1,0 +1,24 @@
+{
+  "split": "holdout10_repeat3",
+  "item_count": 10,
+  "limit": 10,
+  "input_file": "holdout746.jsonl",
+  "input_sha256": "ff32339837554441a7c2871bb7ba40a9ab82eaee661413d4e5ca534412058276",
+  "corpus_sha256": "2357da1e081c873235fe195db66170a8b1236413431e1ad88e85aaacc9d52729",
+  "model": "qwen2.5-0.5b-instruct-q4_0",
+  "backend": "llama.cpp",
+  "local_seed": 0,
+  "workers": 8,
+  "temperature": 0,
+  "item_seconds": 24,
+  "request_seconds": 10,
+  "attempts_per_step": 2,
+  "max_tools_per_item": 1,
+  "max_output_tokens": {
+    "plan": 32,
+    "answer": 24
+  },
+  "statuses": {
+    "ok": 10
+  }
+}

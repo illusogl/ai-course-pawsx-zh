@@ -1,0 +1,10 @@
+{"item_id":"paws-zh-validation-102","output":{"label":0},"status":"ok","latency_ms":5625,"usage":{"tokens_in":348,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1021","output":{"label":0},"status":"ok","latency_ms":5625,"usage":{"tokens_in":398,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1043","output":{"label":0},"status":"ok","latency_ms":5625,"usage":{"tokens_in":431,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1053","output":{"label":1},"status":"ok","latency_ms":5625,"usage":{"tokens_in":461,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1056","output":{"label":1},"status":"ok","latency_ms":5625,"usage":{"tokens_in":477,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1059","output":{"label":0},"status":"ok","latency_ms":5625,"usage":{"tokens_in":414,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1064","output":{"label":0},"status":"ok","latency_ms":5625,"usage":{"tokens_in":436,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1080","output":{"label":0},"status":"ok","latency_ms":5625,"usage":{"tokens_in":363,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-109","output":{"label":0},"status":"ok","latency_ms":843,"usage":{"tokens_in":480,"tokens_out":18,"cost":0.0,"tool_calls":1}}
+{"item_id":"paws-zh-validation-1093","output":{"label":0},"status":"ok","latency_ms":843,"usage":{"tokens_in":525,"tokens_out":18,"cost":0.0,"tool_calls":1}}

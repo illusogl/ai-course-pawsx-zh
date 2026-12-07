@@ -1,0 +1,4 @@
+{"id": "retry_then_ok", "input": {"text_pair": ["山西位于中国北部。", "山西地处中国北部。"]}}
+{"item_id": "invalid_answer", "text_pair": ["黄河向东流。", "黄河向西流。"]}
+{"item_id": "invalid_input", "text_pair": ["一句"]}
+{"item_id": "http_rejected", "text_pair": ["书在桌上。", "桌在书上。"]}

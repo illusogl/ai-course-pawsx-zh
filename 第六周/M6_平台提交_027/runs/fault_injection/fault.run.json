@@ -1,0 +1,26 @@
+{
+  "split": "fault_injection",
+  "item_count": 4,
+  "limit": null,
+  "input_file": "fault_inputs.jsonl",
+  "input_sha256": "93cea03e1749d5f98974fc174828e2d6dcc91900406e7fefaf9a41f1ea88e44e",
+  "corpus_sha256": "2357da1e081c873235fe195db66170a8b1236413431e1ad88e85aaacc9d52729",
+  "model": "deepseek-flash",
+  "backend": "course_gateway",
+  "local_seed": null,
+  "workers": 1,
+  "temperature": 0,
+  "item_seconds": 24,
+  "request_seconds": 10,
+  "attempts_per_step": 2,
+  "max_tools_per_item": 1,
+  "max_output_tokens": {
+    "plan": 32,
+    "answer": 24
+  },
+  "statuses": {
+    "ok": 1,
+    "fail": 1,
+    "error": 2
+  }
+}
