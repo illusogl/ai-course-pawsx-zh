@@ -1,0 +1,51 @@
+{
+  "off.1": {
+    "rows": 100,
+    "statuses": {
+      "ok": 100
+    },
+    "tool_calls": 100
+  },
+  "off.2": {
+    "rows": 100,
+    "statuses": {
+      "ok": 100
+    },
+    "tool_calls": 100
+  },
+  "off.3": {
+    "rows": 100,
+    "statuses": {
+      "ok": 100
+    },
+    "tool_calls": 100
+  },
+  "on.1": {
+    "rows": 100,
+    "statuses": {
+      "ok": 100
+    },
+    "tool_calls": 23
+  },
+  "on.2": {
+    "rows": 100,
+    "statuses": {
+      "ok": 100
+    },
+    "tool_calls": 23
+  },
+  "on.3": {
+    "rows": 100,
+    "statuses": {
+      "ok": 100
+    },
+    "tool_calls": 23
+  },
+  "test400": {
+    "rows": 400,
+    "statuses": {
+      "ok": 400
+    },
+    "tool_calls": 112
+  }
+}

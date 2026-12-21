@@ -1,0 +1,34 @@
+{
+  "started_at": "2026-12-13T02:50:30.366367+00:00",
+  "wall_seconds": 52.36,
+  "variant": "off",
+  "margin": null,
+  "weights_sha256": null,
+  "code_sha256": {
+    "run.py": "e5a75776a62b56181c44326ab6ffefb10f601a166e5ce0cfdd0eeeaebef93d09",
+    "model.py": "3114e18b775fe301c053f5b49c72a34a4369675639ce92867372901fc7701f9b",
+    "retrieval.py": "abe467f164a96fa3f5e84ff9042d139cc8fc69058eb6b6f76e6daba414f1c2ad"
+  },
+  "split": "eval100",
+  "item_count": 100,
+  "limit": null,
+  "input_file": "eval100.jsonl",
+  "input_sha256": "f238268a94109d6ed2f5e21bcaa66aee83234ee7951da7759b3f3a8a21569945",
+  "corpus_sha256": "5d3ca7a7e1e6ca50339ee84d4274538d455f1636e58b4ca0d099d49b347c4ce6",
+  "model": "qwen2.5-0.5b-instruct-q4_0",
+  "backend": "llama.cpp",
+  "local_seed": 0,
+  "workers": 8,
+  "temperature": 0,
+  "item_seconds": 24,
+  "request_seconds": 10,
+  "attempts_per_step": 2,
+  "max_tools_per_item": 1,
+  "max_output_tokens": {
+    "plan": 32,
+    "answer": 24
+  },
+  "statuses": {
+    "ok": 100
+  }
+}
